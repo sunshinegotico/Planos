@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weyland-Yutani Corp - Bio-Division</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        body { 
+            background-color: #000; 
+            color: #ffffff; 
+            font-family: 'Courier New', Courier, monospace; 
+        }
+
+        /* Efeitos de Interação */
+        .card { transition: 0.3s; }
+        .card:hover {
+            border-color: #00ff41 !important;
+            box-shadow: 0 0 15px rgba(0, 255, 65, 0.2);
+        }
+
+        .btn-wy-hover:hover { 
+            background-color: #ffffff !important; 
+            color: #000 !important; 
+        }
+
+        .tracking-widest { letter-spacing: 4px; }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        .animate-pulse { animation: pulse 2s infinite; }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark border-bottom border-secondary py-3">
+        <div class="container">
+            <a href="#" class="navbar-brand fw-bold tracking-widest text-uppercase" style="color: #00ff41;">
+                Weyland-Yutani Corp
+            </a>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <div class="ms-auto text-danger fw-bold small animate-pulse">
+                    <i class="bi bi-record-circle-fill"></i> SISTEMA MU-TH-UR 6000 ONLINE
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="my-5">
+        <div class="container">
+            <header class="text-center mb-5">
+                <h1 class="display-4 fw-bold text-uppercase" style="color: #00ff41;">Protocolos de Gestação</h1>
+                <p class="text-secondary fs-5">Divisão Biológica - Classificado: Nível 10</p>
+            </header>
+            
+            <div class="row row-cols-1 row-cols-lg-3 g-4 my-4 justify-content-center">
+                
+                <div class="col">
+                    <div class="card h-100" style="background-color: #0a0a0a; border: 1px solid #333;">
+                        <div class="card-header text-center py-3 border-0" style="background-color: #d81b60; color: white;">
+                            <h2 class="my-0 fw-bold fs-4">HOSPEDEIRO: HUMANO</h2>
+                        </div>
+                        <div class="card-body text-center">
+                            <p class="card-title display-5 fw-bold text-white">$400<span class="fs-6 text-secondary fw-light">/unid</span></p>
+                            <ul class="list-unstyled my-4 text-start border-top border-secondary pt-3">
+                                <li class="mb-2 text-white"><i class="bi bi-radioactive me-2 text-info"></i>Espécime: <strong>Drone</strong></li>
+                                <li class="mb-2 text-white"><i class="bi bi-clock me-2"></i>Incubação: 24h</li>
+                                <li class="mb-2 text-white"><i class="bi bi-geo-alt me-2"></i>Ambiente: Colônia</li>
+                                <li class="text-muted"><i class="bi bi-x-circle me-2"></i>Resistência Yautja</li>
+                            </ul>
+                            <button class="btn btn-wy-hover w-100 py-2" style="background-color: #00ff41; color: #000; font-weight: bold; border-radius: 0; border: none;">INICIAR INFECÇÃO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-lg" style="background-color: #0a0a0a; transform: scale(1.05); border: 1px solid #ffb300;">
+                        <div class="card-header text-center py-3 border-0" style="background-color: #ffb300; color: black;">
+                            <h2 class="my-0 fw-bold fs-4">HOSPEDEIRO: YAUTJA</h2>
+                        </div>
+                        <div class="card-body text-center">
+                            <p class="card-title display-5 fw-bold text-white">$900<span class="fs-6 text-secondary fw-light">/unid</span></p>
+                            <p class="badge bg-danger text-uppercase">DNA Reflex Ativo</p>
+                            <ul class="list-unstyled my-4 text-start border-top border-secondary pt-3">
+                                <li class="mb-2 text-warning"><i class="bi bi-radioactive me-2"></i>Espécime: <strong>Predalien</strong></li>
+                                <li class="mb-2 text-white"><i class="bi bi-clock me-2"></i>Incubação: 12h</li>
+                                <li class="mb-2 text-white"><i class="bi bi-shield-shaded me-2"></i>Instinto de Caça</li>
+                                <li class="mb-2 text-white"><i class="bi bi-lightning-fill me-2"></i>Força Bruta</li>
+                            </ul>
+                            <button class="btn btn-warning w-100 fw-bold rounded-0 py-2">INICIAR PROTOCOLO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100" style="background-color: #0a0a0a; border: 1px solid #333;">
+                        <div class="card-header text-center py-3 border-0" style="background-color: #b824f8; color: white;">
+                            <h2 class="my-0 fw-bold fs-4">GESTAÇÃO: RAINHA</h2>
+                        </div>
+                        <div class="card-body text-center">
+                            <p class="card-title display-5 fw-bold text-white">$1.200<span class="fs-6 text-secondary fw-light">/unid</span></p>
+                            <ul class="list-unstyled my-4 text-start border-top border-secondary pt-3">
+                                <li class="mb-2" style="color: #b824f8"><i class="bi bi-radioactive me-2"></i>Espécime: <strong>Apex Queen</strong></li>
+                                <li class="mb-2 text-white"><i class="bi bi-egg-fried me-2"></i>Criação de Colmeia</li>
+                                <li class="mb-2 text-white"><i class="bi bi-infinity me-2"></i>Vida Útil: Eterna</li>
+                                <li class="mb-2 text-white"><i class="bi bi-bug-fill me-2"></i>Comando de Prole</li>
+                            </ul>
+                            <button class="btn btn-wy-hover w-100 py-2" style="background-color: #00ff41; color: #000; font-weight: bold; border-radius: 0; border: none;">FUNDAR COLMEIA</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5 pt-5">
+                <h2 class="text-center mb-4 text-uppercase tracking-widest" style="color: #00ff41;">Relatório de Bio-Compatibilidade</h2>
+                <div class="table-responsive">
+                    <table class="table table-dark table-hover align-middle text-center border-secondary">
+                        <thead class="table-secondary">
+                            <tr class="text-dark text-uppercase shadow-sm">
+                                <th class="text-start py-3 ps-4">Atributo de Gestação</th>
+                                <th>Humano</th>
+                                <th>Predador</th>
+                                <th>Rainha</th>
+                            </tr>
+                        </thead>
+                        <tbody class="border-top-0">
+                            <tr>
+                                <td class="text-start ps-4">Letalidade Final</td>
+                                <td>Média</td>
+                                <td class="text-warning fw-bold">ALTA</td>
+                                <td class="text-danger fw-bold">EXTREMA</td>
+                            </tr>
+                            <tr>
+                                <td class="text-start ps-4">Habilidade de Comando</td>
+                                <td>Nenhuma</td>
+                                <td>Nenhuma</td>
+                                <td class="text-success fs-4"><i class="bi bi-check-lg"></i></td>
+                            </tr>
+                            <tr>
+                                <td class="text-start ps-4">Risco de Rebelião</td>
+                                <td>Baixo</td>
+                                <td class="text-success fs-4"><i class="bi bi-check-lg"></i></td>
+                                <td class="text-success fs-4"><i class="bi bi-check-lg"></i></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark py-5 border-top border-secondary mt-5">
+        <div class="container text-center">
+            <h5 class="fw-bold text-white mb-3 tracking-widest">WEYLAND-YUTANI CORP</h5>
+            <p class="text-secondary small mb-4">"Building Better Worlds"</p>
+            <div class="row g-3 justify-content-center small mb-4">
+                <div class="col-auto"><a href="#" class="text-white text-decoration-none border-end pe-3 border-secondary">Manual de Contenção</a></div>
+                <div class="col-auto"><a href="#" class="text-white text-decoration-none border-end pe-3 border-secondary">Segurança Biológica</a></div>
+                <div class="col-auto"><a href="#" class="text-white text-decoration-none">Relatório LV-426</a></div>
+            </div>
+            <p class="text-muted small">© 2122 Weyland-Yutani. Todos os direitos reservados. O uso não autorizado de espécimes resulta em execução imediata.</p>
+        </div>
+    </footer>
+</body>
+</html>
